@@ -55,3 +55,7 @@ Another text was able to move around a bit near the big text, as it is much smal
 
 As for the snow particles, I wanted to create the effect of snow falling. So, I had two snow particles, one right above the other, and had them move downward. _(adding +1 to the Y axis)_  
 When they reached a curtain point at the bottom, they would reset back at the top, creating a seamless loop of falling snow.
+
+
+### moserProject2
+My Final Project for MAGD 150!!!
